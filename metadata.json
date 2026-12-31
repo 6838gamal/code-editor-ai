@@ -1,0 +1,6 @@
+{
+  "name": "CodeEditorAI",
+  "description": "Mobile code editor and AI assistant powered by a remote Ollama server for browsing projects, chatting with streaming LLM responses, and applying tool-called edits with LCS diff preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

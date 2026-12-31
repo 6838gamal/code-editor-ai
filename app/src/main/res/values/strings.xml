@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CodeEditorAI</string>
+
+    <!-- Navigation -->
+    <string name="nav_chat">Chat</string>
+    <string name="nav_files">Files</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common Actions -->
+    <string name="action_copy">Copy</string>
+    <string name="copied">Copied</string>
+    <string name="action_send">Send</string>
+    <string name="action_stop">Stop generation</string>
+    <string name="action_back">Back</string>
+    <string name="action_back_to_chat">Back to Chat</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_create">Create</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_save">Save Settings</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="action_remove">Remove</string>
+    <string name="action_more_options">More options</string>
+    <string name="action_accept">Accept</string>
+    <string name="action_reject">Reject</string>
+    <string name="action_review_diff">Review Diff</string>
+    <string name="action_pick_folder">Open Folder</string>
+    <string name="action_new_file">New File</string>
+    <string name="action_new_folder">New Folder</string>
+    <string name="action_new_chat">New Chat</string>
+    <string name="action_clear_chat">Clear Chat</string>
+    <string name="action_attach_files">Attach files</string>
+    <string name="action_attach_context">Attach as context</string>
+    <string name="action_detach_context">Remove from context</string>
+
+    <!-- Chat -->
+    <string name="role_you">You</string>
+    <string name="role_assistant">Ollama AI</string>
+    <string name="status_streaming">Streaming…</string>
+    <string name="chat_thinking">Thinking…</string>
+    <string name="chat_input_hint">Ask about Python, Flutter, or request edits…</string>
+    <string name="chat_context_meta">%1$d files · ~%2$d tokens</string>
+    <string name="tool_call_label">Tool Call</string>
+    <string name="empty_chat_title">Code smarter with Ollama</string>
+    <string name="empty_chat_subtitle">Connect to your remote Ollama server, attach project files via SAF, and apply AI edits with full LCS diff preview.</string>
+    <string name="quick_files_desc">Browse via SAF</string>
+    <string name="quick_ollama_desc">Server &amp; model</string>
+    <string name="prompt_explain_arch">Explain the project structure and entry points</string>
+    <string name="prompt_find_bugs">Review attached code for bugs and edge cases</string>
+    <string name="prompt_add_tests">Suggest clean unit tests for this module</string>
+
+    <!-- File Browser -->
+    <string name="files_empty_title">Select a project folder</string>
+    <string name="files_empty_subtitle">Pick any Python or Flutter folder using Android Storage Access Framework (no broad storage permission needed).</string>
+    <string name="files_search_hint">Search files and folders…</string>
+    <string name="files_long_press_hint">Tap to preview · Long-press to attach as chat context</string>
+    <string name="files_attached_count">%1$d attached to chat</string>
+    <string name="files_no_matches">No matching files found</string>
+    <string name="attached_badge">Attached</string>
+    <string name="dialog_file_path_label">Relative file path (e.g. lib/utils.dart)</string>
+    <string name="dialog_folder_path_label">Relative folder path</string>
+    <string name="dialog_new_name_label">New name</string>
+    <string name="dialog_delete_confirm">Delete \"%1$s\" permanently?</string>
+
+    <!-- Preview & Diff -->
+    <string name="preview_title">Preview</string>
+    <string name="tab_preview">Preview</string>
+    <string name="tab_diff">Diff</string>
+    <string name="diff_unchanged_count">%1$d unchanged</string>
+    <string name="diff_no_changes">No differences between original and proposed content.</string>
+    <string name="edit_status_label">Status: %1$s</string>
+
+    <!-- Settings -->
+    <string name="settings_server_section">Ollama Server</string>
+    <string name="settings_ollama_url">Server Base URL</string>
+    <string name="settings_fetch_models">Fetch Models (/api/tags)</string>
+    <string name="settings_model_label">Model</string>
+    <string name="settings_params_section">Generation Parameters</string>
+    <string name="settings_temperature">Temperature</string>
+    <string name="settings_num_ctx">Context Window (num_ctx)</string>
+    <string name="settings_prompt_section">System Prompt</string>
+    <string name="settings_reset_prompt">Reset Default</string>
+</resources>

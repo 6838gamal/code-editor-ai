@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CodeEditorAI</string>
+
+    <!-- Navigation -->
+    <string name="nav_chat">المحادثة</string>
+    <string name="nav_files">الملفات</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Common Actions -->
+    <string name="action_copy">نسخ</string>
+    <string name="copied">تم النسخ</string>
+    <string name="action_send">إرسال</string>
+    <string name="action_stop">إيقاف التوليد</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_back_to_chat">العودة للمحادثة</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_create">إنشاء</string>
+    <string name="action_rename">إعادة تسمية</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_save">حفظ الإعدادات</string>
+    <string name="action_refresh">تحديث</string>
+    <string name="action_clear">مسح</string>
+    <string name="action_dismiss">إغلاق</string>
+    <string name="action_remove">إزالة</string>
+    <string name="action_more_options">خيارات إضافية</string>
+    <string name="action_accept">قبول</string>
+    <string name="action_reject">رفض</string>
+    <string name="action_review_diff">مراجعة الفروقات</string>
+    <string name="action_pick_folder">فتح مجلد</string>
+    <string name="action_new_file">ملف جديد</string>
+    <string name="action_new_folder">مجلد جديد</string>
+    <string name="action_new_chat">محادثة جديدة</string>
+    <string name="action_clear_chat">مسح المحادثة</string>
+    <string name="action_attach_files">إرفاق ملفات</string>
+    <string name="action_attach_context">إرفاق كسياق</string>
+    <string name="action_detach_context">إزالة من السياق</string>
+
+    <!-- Chat -->
+    <string name="role_you">أنت</string>
+    <string name="role_assistant">ذكاء Ollama</string>
+    <string name="status_streaming">جارٍ البث…</string>
+    <string name="chat_thinking">جارٍ التفكير…</string>
+    <string name="chat_input_hint">اسأل عن Python أو Flutter أو اطلب تعديلات…</string>
+    <string name="chat_context_meta">%1$d ملفات · ~%2$d رمز</string>
+    <string name="tool_call_label">استدعاء أداة</string>
+    <string name="empty_chat_title">برمج بذكاء مع Ollama</string>
+    <string name="empty_chat_subtitle">اتصل بخادم Ollama البعيد، وأرفق ملفات المشروع عبر SAF، وطبّق تعديلات الذكاء الاصطناعي مع معاينة الفروقات LCS.</string>
+    <string name="quick_files_desc">تصفح عبر SAF</string>
+    <string name="quick_ollama_desc">الخادم والنموذج</string>
+    <string name="prompt_explain_arch">اشرح بنية المشروع ونقاط الدخول الرئيسية</string>
+    <string name="prompt_find_bugs">راجع الكود المرفق بحثاً عن الأخطاء والحالات الحدية</string>
+    <string name="prompt_add_tests">اقترح اختبارات وحدة نظيفة لهذه الوحدة</string>
+
+    <!-- File Browser -->
+    <string name="files_empty_title">اختر مجلد المشروع</string>
+    <string name="files_empty_subtitle">اختر أي مجلد Python أو Flutter باستخدام إطار الوصول إلى التخزين (SAF) بدون أذونات تخزين واسعة.</string>
+    <string name="files_search_hint">ابحث في الملفات والمجلدات…</string>
+    <string name="files_long_press_hint">اضغط للمعاينة · اضغط مطولاً للإرفاق كسياق للمحادثة</string>
+    <string name="files_attached_count">%1$d مرفق بالمحادثة</string>
+    <string name="files_no_matches">لم يتم العثور على ملفات مطابقة</string>
+    <string name="attached_badge">مرفق</string>
+    <string name="dialog_file_path_label">المسار النسبي للملف (مثال: lib/utils.dart)</string>
+    <string name="dialog_folder_path_label">المسار النسبي للمجلد</string>
+    <string name="dialog_new_name_label">الاسم الجديد</string>
+    <string name="dialog_delete_confirm">هل تريد حذف \"%1$s\" نهائياً؟</string>
+
+    <!-- Preview & Diff -->
+    <string name="preview_title">معاينة</string>
+    <string name="tab_preview">معاينة</string>
+    <string name="tab_diff">الفروقات</string>
+    <string name="diff_unchanged_count">%1$d دون تغيير</string>
+    <string name="diff_no_changes">لا توجد فروقات بين المحتوى الأصلي والمقترح.</string>
+    <string name="edit_status_label">الحالة: %1$s</string>
+
+    <!-- Settings -->
+    <string name="settings_server_section">خادم Ollama</string>
+    <string name="settings_ollama_url">عنوان الخادم الأساسي</string>
+    <string name="settings_fetch_models">جلب النماذج (/api/tags)</string>
+    <string name="settings_model_label">النموذج</string>
+    <string name="settings_params_section">معاملات التوليد</string>
+    <string name="settings_temperature">درجة الحرارة (Temperature)</string>
+    <string name="settings_num_ctx">نافذة السياق (num_ctx)</string>
+    <string name="settings_prompt_section">موجه النظام (System Prompt)</string>
+    <string name="settings_reset_prompt">إعادة الافتراضي</string>
+</resources>
